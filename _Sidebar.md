@@ -13,3 +13,4 @@
 * Diseño UML de la solucion
 ----------
 #### Glosario
+* Glosario
