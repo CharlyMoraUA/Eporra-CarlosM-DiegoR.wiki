@@ -1,6 +1,6 @@
 #### Modelo conceptual
 * [Modelo conceptual Carlos](Modelo-conceptual-Carlos)
-* Modelo conceptual Diego
+* [Modelo conceptual Diego] (Modelo-conceptual-Diego)
 
 ---------------------------
 #### Historias de usuario
